@@ -5,7 +5,8 @@ for(var i=0; i<document.querySelectorAll(".drum").length; i++){
         buttomAnimation(buttonInnerHTML);
     });
 }
-
+// addEventListener is higher order function
+// the function that is pass in higher order function is callback function (in this the anonymous function)
 document.addEventListener("keydown",function(event){
     makeSound(event.key);
     buttomAnimation(event.key);
