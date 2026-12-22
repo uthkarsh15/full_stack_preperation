@@ -1,3 +1,11 @@
+// all these are equal because of jQuery library
+// document.querySelector("h1");
+// jQuery("h1");
+// $("h1");
+
+
+
+
 // $("button").click(function(){
 //     $("h1").css("color", "purple");
 // })
@@ -49,6 +57,6 @@
 //     $("h1").animate({margin:"20%"});
 // })
 
-$("button").click(function(){
-    $("h1").slideUp().slideDown().animate({opacity:0.5});
-})
+// $("button").click(function(){
+//     $("h1").slideUp().slideDown().animate({opacity:0.5});
+// })
