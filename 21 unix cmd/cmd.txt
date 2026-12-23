@@ -1,0 +1,47 @@
+cd 'd:/full_stack_preperation/21 unix cmd'
+// change directory 
+
+mkdir test
+// create folder
+
+ls
+//list no hidden files
+
+ls -a
+// list all the files
+
+
+mkdir .secret2
+attrib +h .secret
+// create hidden files
+
+cd ~
+// root directory
+
+
+ctrl + a // begin in command
+
+ctrl + e // end of command
+
+ctrl + u // clear command without executing
+
+
+touch test2.txt // create file
+
+
+
+open test2.txt // MAC
+start test2.txt // windows 
+// open file in default viewer
+
+ code test2.txt // open in vscode
+
+
+rm test.txt // remove file
+
+pwd //print working directory
+
+rm * // remove everything in the directory
+
+
+rm -r removed/ remove the directory
